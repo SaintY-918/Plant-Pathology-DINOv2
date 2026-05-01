@@ -1,0 +1,40 @@
+# Model weights
+*.pth
+*.pt
+*.ckpt
+
+# Data & Images
+data/
+!data/train.csv
+!data/sample_submission.csv
+
+# Documentation
+OPTIMIZATION_PLAN.md
+
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Outputs
+submission.csv
+best_model.pth
+
+# Kaggle API Key
+kaggle.json
+
+# Claude settings
+.claude/
